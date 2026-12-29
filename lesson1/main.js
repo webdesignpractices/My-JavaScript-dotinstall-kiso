@@ -19,13 +19,24 @@ console.log(10 + 2 * 3);
 console.log((10 + 2) * 3);*/
 
 //定数を使ってみよう
-console.log(150 * 120 * 1.1);
+/*console.log(150 * 120 * 1.1);
 console.log(150 * 130 * 1.1);
-console.log(150 * 140 * 1.1);
+console.log(150 * 140 * 1.1);*/
 
-const price = 150; //=は代入演算子と呼ばれる
+//変数→再代入可
+let price = 150; //=は代入演算子と呼ばれる
+//定数
 const rate = 1.1;
 
 console.log(price * 120 * rate);
 console.log(price * 130 * rate);
 console.log(price * 140 * rate);
+
+price = 151; 
+
+console.log(price * 120 * rate);
+console.log(price * 130 * rate);
+console.log(price * 140 * rate);
+
+
+
